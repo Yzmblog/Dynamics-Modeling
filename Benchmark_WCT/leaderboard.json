@@ -19,6 +19,12 @@
    "what": "World Chase Tag's small arena, the Compact Quad: 8.1 x 8.1 m; two caged platforms and two frames of long boards, joined into a ring by four beams at about 1.15 m. It is built to be vaulted: a walking robot stays outside the ring, on the floor along its west and south",
    "source": "[World Chase Tag's specification](https://www.worldchasetag.com/quad) for the size; the top view shown by its licensee for the Americas (the [clearance diagram](https://americanparkour.com/news/world-chase-tag-americas-offers-new-8-meter-quad/)) for the layout, and that picture's perspective and the same modules of the 12 m arena for the heights; every reading is in [`arena/make_quad8.py`](arena/make_quad8.py) ([World Chase Tag, no date](docs/REFERENCES.md#wctquad); [American Parkour, 2023](docs/REFERENCES.md#apk2023))"
   },
+  "wct8_france": {
+   "name": "WCT8 France, 2026",
+   "file": "wct8_france_walls",
+   "what": "the 12 x 12 m Quad at UBC40, with two open tables joined by a board, a pair of towers and a ramp by the north line",
+   "source": "six views from the [knockouts](docs/REFERENCES.md#wct2026c), checked on two [group-stage frames](docs/REFERENCES.md#quadside2026). The median projection error corresponds to 3.7 cm in each. See the [measurements and limits](arena/measure/wct8_france.md)"
+  },
   "wct2021": {
    "name": "WCT Backyard, 2021",
    "file": "wct_2021_walls",

@@ -65,7 +65,8 @@ ROOT = HERE.parent
 sys.path[:0] = [str(ROOT / "humanoid"), str(HERE)]
 
 # name -> its file in arena/, with the boundary walls
-ARENAS = {"quad12": "wct_quad_v4_walls", "quad8": "wct_quad8_walls", "wct2021": "wct_2021_walls", "wct2017": "wct_2017_walls",
+ARENAS = {"quad12": "wct_quad_v4_walls", "quad8": "wct_quad8_walls", "wct8_france": "wct8_france_walls",
+          "wct2021": "wct_2021_walls", "wct2017": "wct_2017_walls",
           "wct2016": "wct_2016_walls", "kabaddi": "kabaddi_court_walls", "khokho": "khokho_court_walls",
           "parkour": "parkour_park_walls", "rmua2022": "rmua_2022_walls", "quad": "wct_quad_walls"}
 CAMERA_TRACK = ("quad12", "quad")                             # where the onboard RGB camera track is played so far
@@ -321,7 +322,8 @@ def main():
     parser.add_argument("--doors", help="doors.json measured for the policy of --policy (humanoid/doors.py)")
     parser.add_argument("--moves", help="moves.json measured for the policy of --policy (humanoid/moves.py)")
     parser.add_argument("--arena", default="quad12", help=f"the arena: {', '.join(ARENAS)} (default quad12, World Chase Tag's "
-                        "12 m arena, version 4; quad8 is its 8 m arena, wct2021 the garden arena of its Backyard Flight Club of "
+                        "12 m arena, version 4; quad8 is its 8 m arena, wct8_france the UBC40 layout of 2026, "
+                        "wct2021 the garden arena of its Backyard Flight Club of "
                         "2021, wct2017 the arena of World Chase Tag 2 of 2017, wct2016 the arena of its first championship of "
                         "2016, kabaddi and khokho are the courts of those two tag sports, parkour a parkour park, rmua2022 the "
                         "RoboMaster 2022 University AI Challenge Battlefield; quad is "

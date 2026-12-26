@@ -94,6 +94,13 @@ SETTING = {
                  "ways": "No structure here is walked under or climbed: the way to a point leads round them. A line of beams "
                          "lies across the south of the arena, and the ways round it are at its two ends.",
                  "span": "the arena from -6.2 to 6.2 in x and in y"},
+    "wct8_france": {"arena": "in the 12 m square arena of World Chase Tag 8 France at UBC40, with two tables joined by a "
+                             "narrow board in the middle and two towers in the north",
+                    "start": "The chaser starts on the floor just north of the long line of beams in the south. "
+                             "The evader starts on open floor.",
+                    "ways": "The way north on foot leads round the ends of the two tables. The gap between the towers "
+                            "is cut off from the main floor.",
+                    "span": "the arena from -6 to 6 on both"},
     "wct_2021": {"arena": "in the garden arena of World Chase Tag's Backyard Flight Club of 2021, 13 m wide and 11.6 m long: "
                           "tables, beams, two towers and platforms in cages of tubes stand on its lawn",
                  "start": "The chaser starts on open lawn in the south; the evader starts on open lawn.",
