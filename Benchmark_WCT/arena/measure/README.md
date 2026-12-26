@@ -65,6 +65,7 @@ Say how good it is, in numbers. Ours:
 
 | arena | video | readings | median miss | two frames that the fit has not seen |
 |---|---|---|---|---|
+| [WCT8 France](wct8_france.md) | two, 1920 x 1080 | 337 in 6 frames, 28 more placed with the cameras held | 4.74 px | 3.7 cm in each (median) |
 | 2021 | one, 3840 x 2160 | 748 in 23 frames | 9.5 px | foretold to 2.6 and 5.9 cm (median) |
 | 2017 | four, 1280 x 720 | 262 in 7 frames | 4.0 px | none was put aside |
 | 2016 | two, 1920 x 1080 | 120 in 7 frames, 55 more placed with the cameras held | 5.5 px | none was put aside |

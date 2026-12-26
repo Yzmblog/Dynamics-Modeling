@@ -5,12 +5,13 @@
 This page: every arena, what it is in the world, and where its measures come from.
 
 Every arena is a real one, today's or a past event's, in its real measures as closely as its source gives them, and
-the source is named: what is tried here can be built. Five are World Chase Tag's own:
+the source is named: what is tried here can be built. Six are World Chase Tag's own:
 
 | arena | `--arena` | what it is in the world | size | source |
 |---|---|---|---|---|
 | **WCT Quad** | `quad12` | the competition arena of World Chase Tag, full of platforms, beams and tube frames; version 4 of its model | 12 x 12 m | World Chase Tag's specification, the drawings of an installed arena, and broadcast frames for the Sisters ([`arena/README.md`](../arena/README.md)) |
 | **WCT 8 m Quad** | `quad8` | World Chase Tag's small arena, the Compact Quad: two caged platforms and two frames of long boards, joined into a ring by beams | 8.1 x 8.1 m | World Chase Tag's specification for the size, the top view its licensee for the Americas shows for the layout ([`arena/make_quad8.py`](../arena/make_quad8.py)) |
+| **WCT8 France, 2026** | `wct8_france` | the Quad at UBC40, with two open tables joined by a board, twin towers and a ramp along the north line | 12 x 12 m | [Six knockout views and two group-stage checks](../arena/measure/wct8_france.md). See the [MuJoCo model and its limits](../arena/README.md#wct8-france-at-ubc40-2026). |
 | **WCT Backyard, 2021** | `wct2021` | the garden arena of World Chase Tag's Backyard Flight Club: the 12 m Quad's kit in a layout of its own, two square tables, two towers with a sloping board between them, platforms in cages of tubes, a high beam with a ladder of rails, a row of beams along the hedge | 13.0 x 11.6 m | no drawing is public: measured from World Chase Tag's 4K video of the event, 748 readings in 23 frames, boards good to 2 to 3 cm ([`arena/make_wct2021.py`](../arena/make_wct2021.py)) |
 | **WCT 2 arena, 2017** | `wct2017` | the arena World Chase Tag built for its second championship (York Hall, London): painted boards on scaffold tubes, a front line of beams, tables, two ramps, a high table and a caged platform | 12.4 x 12.4 m | no drawing is public: measured from World Chase Tag's own match videos, 262 readings in seven frames from two camera positions ([`arena/make_wct2017.py`](../arena/make_wct2017.py)) |
 | **WCT arena, 2016** | `wct2016` | the arena of the first Chase Tag championship, "The Storror Chase Off" (Trinity Buoy Wharf, London): dark boards on tube frames, a front line of two beams with a low board between them, two low tables, two towers with a sloping board, three platforms and two ramps | 13.5 x 13.0 m | World Chase Tag's own plan of it for what stands where; the measures from its videos of the event, 175 readings in seven frames from four camera places ([`arena/make_wct2016.py`](../arena/make_wct2016.py)) |

@@ -9,6 +9,7 @@ and each file says where its numbers come from.
 |---|---|---|
 | WCT Quad | `wct_quad_v4.xml`, `wct_quad_v4_walls.xml` | the competition arena of World Chase Tag, 12 x 12 m, full of structures (version 4; version 3 is `wct_quad.xml`) |
 | WCT 8 m Quad | `wct_quad8.xml`, `wct_quad8_walls.xml` | World Chase Tag's small arena, the Compact Quad, 8.1 x 8.1 m, a ring of structures |
+| WCT8 France, 2026 | `wct8_france.xml`, `wct8_france_walls.xml` | the 12 m Quad at UBC40 with a ramp along the north line and two open tables joined by a board |
 | WCT Backyard, 2021 | `wct_2021.xml`, `wct_2021_walls.xml` | the garden arena of World Chase Tag's Backyard Flight Club, 13.0 x 11.6 m, the 12 m Quad's kit in a layout of its own, measured from the event's 4K video |
 | WCT 2 arena, 2017 | `wct_2017.xml`, `wct_2017_walls.xml` | the arena of World Chase Tag's second championship (York Hall, London), 12.4 x 12.4 m, measured from its match videos |
 | WCT arena, 2016 | `wct_2016.xml`, `wct_2016_walls.xml` | the arena of the first Chase Tag championship (Trinity Buoy Wharf, London), 13.5 x 13.0 m, measured from its videos with World Chase Tag's own plan as the guide |
@@ -117,6 +118,37 @@ board at 1.15 m (`walls-clean-s4`, three falls).
 ```bash
 python arena/make_quad8.py --check     # the two files are what the script writes
 ```
+
+## WCT8 France at UBC40 (2026)
+
+![MuJoCo view from the south-east, with the long front beam near the viewer and the two towers beyond the tables](../media/arena_wct8_france.jpg)
+
+The [measurements](measure/wct8_france.md) come from six knockout views and two independent group-stage
+frames. [The generator](make_wct8_france.py) reads 25 board tops from the fit. Four are inclined. The sides of
+the red and blue boxes are closed. Both square tables are open underneath. The chaser starts north of the
+front beam, facing the gap between the tray and the sled. On the walking map, the path north goes around
+the west end of the tables. All eight evader starts lie on this connected part of the floor.
+
+The 12 m lines, 12.1 m equipment envelope and 18 mm boards follow the Quad specification. The fitted ends
+of the Sisters extend 7–11 cm beyond the west edge of the envelope, the east tower 3 cm beyond the north
+edge and the bench 52 cm beyond the east edge. The simulation trims these ends to the envelope. The bench
+posts sit just inside the line of the envelope. The error table refers to the original fit, before trimming.
+The top rails reach 1.99 m in the model, above the standard Quad's 1.85 m. Two views of each high rail
+support the extra height, though the scale and the precise joint centres are uncertain. The generator marks
+estimated supports and details seen from one side. It omits the sloping apron, signs and pads.
+
+From `Benchmark_WCT`, regenerate both files and check the result with the repository's Python packages.
+
+```sh
+python arena/make_wct8_france.py
+python -I -B arena/make_wct8_france.py --check
+python arena/verify_wct8_france.py
+```
+
+The last command loads both files in MuJoCo, traces supporting contacts to the floor, and checks that the
+chaser can reach all eight starts without any learned crossings. It needs no policy weights. To play matches
+with `--arena wct8_france`, first [measure the policies in this layout](../CONTRIBUTING.md#enter-an-arena)
+and put their measurements in `data/<cerebellum>/wct8_france/`.
 
 ## The garden arena of the Backyard Flight Club (2021)
 
