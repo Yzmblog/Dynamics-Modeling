@@ -42,6 +42,10 @@ if [ -f arena/make_wct2017.py ]; then
   if "$PY" -I -B arena/make_wct2017.py --check > /dev/null 2>&1; then say ok "the 2017 arena's files are what arena/make_wct2017.py writes"
   else say FAIL "arena/wct_2017.xml or wct_2017_walls.xml is not what arena/make_wct2017.py writes"; fi
 fi
+if [ -f arena/make_wct8_france.py ]; then
+  if "$PY" -I -B arena/make_wct8_france.py --check > /dev/null 2>&1; then say ok "WCT8 France matches its generator"
+  else say FAIL "run python arena/make_wct8_france.py to regenerate the WCT8 France arena files"; fi
+fi
 if [ -f arena/make_wct2021.py ]; then
   if "$PY" -I -B arena/make_wct2021.py --check > /dev/null 2>&1; then say ok "the 2021 arena's files are what arena/make_wct2021.py writes"
   else say FAIL "arena/wct_2021.xml or wct_2021_walls.xml is not what arena/make_wct2021.py writes"; fi
