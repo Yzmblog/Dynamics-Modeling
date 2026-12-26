@@ -36,8 +36,9 @@ python arena/measure/look.py draw arena/measure/wct8_france_readings.py H H.jpg 
 A–F give six camera poses from four corners of the floor. The joint fit of 337 readings has
 a median residual of 4.74 pixels. Its largest residual (19.5 px) is on the green link to
 the tray, where the end disappears behind the front beam in B. The top is modelled as a
-single incline. Another 14 observations locate seven rail joints with the cameras fixed
-(median 1.02 px). The far end of the east bench in C is hidden by the wooden gantry.
+single incline. Another 28 observations place seven rail joints and the two short green boards beside
+the sled with the cameras fixed (median 1.20 px). In B and C the two tops can be distinguished
+at 1.14 m and 0.96 m. The far end of the east bench in C is hidden by the wooden gantry.
 The two posts were measured separately from the overhang.
 
 | Independent frame | Points | Median miss | Largest miss |
@@ -49,4 +50,5 @@ For each prediction, `views.py` holds the geometry fixed and fits the camera to 
 other points in that frame. The centimetres convert the image residual at the point's
 distance. They do not measure absolute 3D accuracy. The largest discrepancy in H is at
 the junction of the bench and the high beam, where the edges overlap. These checks
-cover visible corners, not the hidden supports or the exact shape of the tubular frames.
+cover visible corners. The two short green boards, hidden supports and tubular frames have no
+independent error estimate.

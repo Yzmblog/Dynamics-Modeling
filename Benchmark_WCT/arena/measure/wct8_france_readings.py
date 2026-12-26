@@ -50,9 +50,11 @@ board("tray", -2, -1, 1.2, 0.7, 0.85)
 board("sled", 3, -0.8, 1.4, 0.8, 0.35)
 
 
-def corners(view, part, sw=None, se=None, ne=None, nw=None, *, feet=False):
+def corners(view, part, sw=None, se=None, ne=None, nw=None, *, feet=False, loose=False):
     """SW, SE, NE, NW in world order, regardless of the camera."""
     target = CHECKS if view in ("G", "H") else READINGS
+    if loose:
+        target = LOOSE
     for (a, b), uv in zip(((-1, -1), (1, -1), (1, 1), (-1, 1)), (sw, se, ne, nw)):
         if uv is not None:
             target.append((view, part, a, b, "0" if feet else TOP[part], *uv))
@@ -270,6 +272,15 @@ joint("west_sw", (-4.8, 2.4, 1.9), C=(1011, 470), F=(978, 366))
 joint("red_sw", (-4.4, -4, 1.9), D=(764, 230), E=(764, 135))
 joint("front_se", (3.1, -3.8, 1.8), A=(738, 461), C=(946, 185))
 joint("front_ne", (3.1, -3.5, 1.8), A=(793, 454), C=(922, 187))
+
+# The two short green boards beside the sled overlap in A. Their separate
+# levels are visible in B and C. Place them without changing the main fit.
+board("upper", 2.25, -1.2, .26, .7, 1.1)
+board("lower", 2.1, -.1, .26, 1.1, .95)
+corners("B", "upper", (585, 281), (553, 284), (610, 306), (645, 303), loose=True)
+corners("C", "upper", (827, 315), (808, 309), (742, 325), (762, 329), loose=True)
+corners("B", "lower", (674, 330), None, (745, 378), (780, 373), loose=True)
+corners("C", "lower", (760, 354), None, (635, 377), (649, 380), loose=True)
 
 # Day 1. No point in these frames enters READINGS or LOOSE. views.py fits
 # only the camera and leaves out the point it is about to predict.

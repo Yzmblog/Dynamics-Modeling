@@ -50,6 +50,8 @@
     <geom name="catwalk" type="box" material="green" pos="-2.28228 4.0811 1.48953" size="0.94261 0.1468 0.009" euler="0 -9.71115 0" />
     <geom name="ramp" type="box" material="beam" pos="2.46083 5.7175 1.05428" size="1.3091 0.2565 0.009" euler="0 27.6172 0" />
     <geom name="link" type="box" material="green" pos="-1.9451 -2.67962 0.9343" size="0.263 1.01115 0.009" euler="-5.89497 0 0" />
+    <geom name="upper" type="box" material="green" pos="2.2538 -1.1802 1.1276" size="0.1294 0.3569 0.009" euler="0 0 0" />
+    <geom name="lower" type="box" material="green" pos="2.094 -0.1391 0.9492" size="0.12205 0.5611 0.009" euler="0 0 0" />
     <!-- EST supporting frames and panels. See make_wct8_france.py for the measured joints. -->
     <geom name="red_sw" type="capsule" material="steel" size="0.024" fromto="-4.39255 -3.95125 0.024 -4.39255 -3.95125 0.5012" />
     <geom name="red_nw" type="capsule" material="steel" size="0.024" fromto="-4.39255 -2.77575 0.024 -4.39255 -2.77575 0.5012" />
@@ -247,10 +249,12 @@
     <geom name="rung_2" type="capsule" material="steel" size="0.024" fromto="-3.8144 -0.62025 0.91 -3.8498 0.70725 0.91" />
     <geom name="tray_panel" type="box" material="beam" pos="-2.6112 -1.2848 0.4146" size="0.009 0.3252 0.4146" />
     <geom name="ridge_rail" type="capsule" material="steel" size="0.024" fromto="3.69135 -2.57815 1.22 3.69135 -0.43385 1.22" />
-    <geom name="side_step" type="box" material="green" pos="2.4851 -1.214 0.76" size="0.14 0.86 0.009" />
-    <geom name="step_s" type="capsule" material="steel" size="0.024" fromto="2.4851 -2.044 0.024 2.4851 -2.044 0.96" />
-    <geom name="step_n" type="capsule" material="steel" size="0.024" fromto="2.4851 -0.384 0.024 2.4851 -0.384 0.96" />
-    <geom name="step_rail" type="capsule" material="steel" size="0.024" fromto="2.4851 -2.044 0.96 2.4851 -0.384 0.96" />
+    <geom name="upper_s" type="capsule" material="steel" size="0.024" fromto="2.2538 -1.5131 0.024 2.2538 -1.5131 1.0946" />
+    <geom name="upper_n" type="capsule" material="steel" size="0.024" fromto="2.2538 -0.8473 0.024 2.2538 -0.8473 1.0946" />
+    <geom name="upper_rail" type="capsule" material="steel" size="0.024" fromto="2.2538 -1.5131 1.0946 2.2538 -0.8473 1.0946" />
+    <geom name="lower_s" type="capsule" material="steel" size="0.024" fromto="2.094 -0.6762 0.024 2.094 -0.6762 0.9162" />
+    <geom name="lower_n" type="capsule" material="steel" size="0.024" fromto="2.094 0.398 0.024 2.094 0.398 0.9162" />
+    <geom name="lower_rail" type="capsule" material="steel" size="0.024" fromto="2.094 -0.6762 0.9162 2.094 0.398 0.9162" />
     <geom name="catwalk_s" type="capsule" material="steel" size="0.024" fromto="-3.1889 3.9583 0.024 -3.1889 3.9583 1.3154" />
     <geom name="catwalk_n" type="capsule" material="steel" size="0.024" fromto="-3.1889 4.2039 0.024 -3.1889 4.2039 1.3154" />
     <geom name="catwalk_foot" type="capsule" material="steel" size="0.024" fromto="-3.1889 3.9583 0.024 -3.1889 4.2039 0.024" />
@@ -279,8 +283,8 @@
     <site name="evader_start_2" pos="-5.5 5.4 0" size=".1" rgba=".1 .2 1 0" />
     <site name="evader_start_3" pos="-2.5 5.2 0" size=".1" rgba=".1 .2 1 0" />
     <site name="evader_start_4" pos="-5.3 -1.9 0" size=".1" rgba=".1 .2 1 0" />
-    <site name="evader_start_5" pos="2.2 4.7 0" size=".1" rgba=".1 .2 1 0" />
-    <site name="evader_start_6" pos="5.4 4.7 0" size=".1" rgba=".1 .2 1 0" />
-    <site name="evader_start_7" pos="5.3 1 0" size=".1" rgba=".1 .2 1 0" />
+    <site name="evader_start_5" pos="-2.5 2.7 0" size=".1" rgba=".1 .2 1 0" />
+    <site name="evader_start_6" pos="-5.4 3.6 0" size=".1" rgba=".1 .2 1 0" />
+    <site name="evader_start_7" pos="-4.5 -5.2 0" size=".1" rgba=".1 .2 1 0" />
   </worldbody>
 </mujoco>

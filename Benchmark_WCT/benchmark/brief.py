@@ -98,8 +98,8 @@ SETTING = {
                              "narrow board in the middle and two towers in the north",
                     "start": "The chaser starts on the floor just north of the long line of beams in the south. "
                              "The evader starts on open floor.",
-                    "ways": "The way north on foot leads round the ends of the two tables. The gap between the towers "
-                            "is cut off from the main floor.",
+                    "ways": "The way north on foot leads around the west end of the tables. The eastern side "
+                            "of the arena is cut off from the chaser on foot.",
                     "span": "the arena from -6 to 6 on both"},
     "wct_2021": {"arena": "in the garden arena of World Chase Tag's Backyard Flight Club of 2021, 13 m wide and 11.6 m long: "
                           "tables, beams, two towers and platforms in cages of tubes stand on its lawn",

@@ -64,7 +64,7 @@ class Board:
         colour = "beam"
         if self.name in ("red", "blue", "west", "east", "tray", "sled", "left", "right"):
             colour = "blue"
-        if self.name in ("front_c", "bay", "bridge", "link", "catwalk", "step"):
+        if self.name in ("front_c", "bay", "bridge", "link", "catwalk", "step", "upper", "lower"):
             colour = "green"
         ET.SubElement(world, "geom", name=self.name, type="box", material=colour, pos=numbers(*pos),
                       size=numbers(size[0] / 2, size[1] / 2, T / 2), euler=numbers(*map(math.degrees, turn)))
@@ -178,17 +178,18 @@ def scaffolds(world, boards):
     for i, h in enumerate((.35, .63, .91)):
         tube(world, f"rung_{i}", (south.e - R, south.n - R, h), (north.e - R, north.s + R, h))
 
-    # ONE tray end panel in C, ridge rail in A, small side step in H.
-    tray, ridge, sled = boards["tray"], boards["ridge"], boards["sled"]
+    # ONE tray end panel in C and ridge rail in A.
+    tray, ridge = boards["tray"], boards["ridge"]
     ET.SubElement(world, "geom", name="tray_panel", type="box", material="beam",
                   pos=numbers(tray.w + R, tray.y, tray.z / 2), size=numbers(T / 2, (tray.n - tray.s) / 2, tray.z / 2))
     tube(world, "ridge_rail", (ridge.w + R, ridge.s + R, 1.22), (ridge.w + R, ridge.n - R, 1.22))
-    x = sled.w + .14
-    ET.SubElement(world, "geom", name="side_step", type="box", material="green",
-                  pos=numbers(x, sled.y, .76), size=numbers(.14, .86, T / 2))
-    for end, y in (("s", sled.y - .83), ("n", sled.y + .83)):
-        post(world, "step_" + end, x, y, .96)
-    tube(world, "step_rail", (x, sled.y - .83, .96), (x, sled.y + .83, .96))
+    # FIT two green boards at different heights. EST centre posts and rails.
+    for name in ("upper", "lower"):
+        b = boards[name]
+        z = b.z - T - R
+        post(world, name + "_s", b.x, b.s + R, z)
+        post(world, name + "_n", b.x, b.n - R, z)
+        tube(world, name + "_rail", (b.x, b.s + R, z), (b.x, b.n - R, z))
 
     # EST supports at the open ends of the inclines, and rails to the towers.
     for name in ("catwalk", "bay", "ramp"):
@@ -255,7 +256,7 @@ def document(walls):
     return ET.tostring(root, encoding="unicode") + "\n"
 
 
-EVADERS = [(-2.8, .6), (-5.4, 2), (-5.5, 5.4), (-2.5, 5.2), (-5.3, -1.9), (2.2, 4.7), (5.4, 4.7), (5.3, 1)]
+EVADERS = [(-2.8, .6), (-5.4, 2), (-5.5, 5.4), (-2.5, 5.2), (-5.3, -1.9), (-2.5, 2.7), (-5.4, 3.6), (-4.5, -5.2)]
 
 
 if __name__ == "__main__":
