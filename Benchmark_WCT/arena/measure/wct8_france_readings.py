@@ -194,3 +194,59 @@ READINGS.extend([
     ("E", "north", "?", -1, "north.top", 125, 385),
     ("F", "north", "?", 1, "north.top", 1116, 570),
 ])
+
+# Mountain: two high narrow decks, joined to the two rear platforms.
+board("tower_w", -1.15, 4.75, 0.32, 2.12, 1.64)
+board("tower_e", 0.9, 4.75, "tower_w.width", "tower_w.depth", "tower_w.top")
+corners("A", "tower_w", (1179, 278), (1204, 281), (1338, 267), (1316, 264))
+corners("B", "tower_w", se=(1500, 333))
+corners("C", "tower_w", (514, 453), None)
+corners("D", "tower_w", sw=(643, 193), nw=(530, 187))
+corners("A", "tower_e", (1355, 302), (1384, 306), (1510, 283), (1482, 280))
+corners("B", "tower_e", (1353, 377), (1321, 390), (1802, 525), (1826, 511))
+corners("B", "tower_e", sw=(1308, 686), se=(1277, 704), nw=None, feet=True)
+corners("C", "tower_e", sw=(334, 391), se=(318, 386))
+corners("D", "tower_e", sw=(808, 186), nw=(697, 174))
+READINGS.extend([
+    ("B", "tower_w", 1, "?", "tower_w.top", 1793, 416),
+    ("C", "tower_w", 1, "?", "tower_w.top", 295, 495),
+])
+
+board("bay", 2.1, 3.75, 1.85, 0.33, 1.27)
+corners("A", "bay", (1382, 343), (1540, 371), (1575, 364), (1404, 338))
+corners("B", "bay", (1279, 443), (1053, 491), (1110, 511), (1325, 461))
+corners("C", "bay", sw=(323, 420), se=None, nw=(279, 429))
+board("bridge", 0, 1.0, 2.0, 0.36, "west.top")
+corners("A", "bridge", (987, 411), (1124, 454))
+corners("B", "bridge", sw=(1124, 382), se=(908, 414), ne=(961, 434), nw=(1167, 399))
+corners("C", "bridge", sw=(837, 494), se=(695, 448), ne=(650, 457), nw=(799, 508))
+
+# Sloping spans have a separate top elevation for the opposite end.
+def slope(name, x, y, span, depth, low, high, axis, views):
+    board(name, x, y, span, depth, low)
+    START[name + ".other"] = high
+    for view, pixels in views.items():
+        for (a, b), uv in zip(((-1, -1), (1, -1), (1, 1), (-1, 1)), pixels):
+            if uv is not None:
+                z = name + (".top" if (a, b)[axis] < 0 else ".other")
+                READINGS.append((view, name, a, b, z, *uv))
+
+
+slope("step", 0, 3.1, 1.65, 0.5, 1.06, 1.24, 1, {
+    "A": [(1134, 347), (1285, 378), (1316, 345), (1163, 320)],
+    "D": [(694, 262), (871, 251), (849, 226), (676, 237)],
+})
+slope("catwalk", -2.26, 3.65, 1.9, 0.34, 1.17, 1.62, 0, {
+    "A": [None, (1180, 278), (1204, 278), None],
+    "F": [(416, 540), (251, 464), (193, 462), (341, 544)],
+    "C": [(661, 569), (484, 459), (436, 472), (608, 590)],
+})
+slope("ramp", 2.3, 5.52, 2.4, 0.48, 1.6, 0.37, 0, {
+    "A": [(1476, 289), (1705, 452), None, (1509, 282)],
+    "B": [(1654, 486), (1284, 919), (1420, 990), (1761, 516)],
+})
+slope("link", -2, -2.45, 0.35, 1.67, 1.07, 0.82, 1, {
+    "A": [(456, 405), (485, 414), (706, 409), (675, 399)],
+    "B": [(851, 216), (813, 220), (988, 281), (1037, 278)],
+    "C": [(1361, 363), (1323, 355), (1146, 429), (1199, 441)],
+})
