@@ -250,3 +250,23 @@ slope("link", -2, -2.45, 0.35, 1.67, 1.07, 0.82, 1, {
     "B": [(851, 216), (813, 220), (988, 281), (1037, 278)],
     "C": [(1361, 363), (1323, 355), (1146, 429), (1199, 441)],
 })
+
+# Tube joints. The painted boards give cleaner corners than the scaffold.
+# Locate the latter with the cameras fixed, taking the centre of each bend.
+LOOSE = []
+
+
+def joint(name, xyz, **pixels):
+    names = tuple(f"{name}.{axis}" for axis in "xyz")
+    START.update(zip(names, xyz))
+    for view, uv in pixels.items():
+        LOOSE.append((view, *names, *uv))
+
+
+joint("east_se", (4.5, 2, 1.9), A=(1649, 338), B=(535, 293))
+joint("east_ne", (4.5, 3.9, 1.9), A=(1768, 317), B=(809, 407))
+joint("east_mid", (4.5, 3.9, 1.4), A=(1759, 385), B=(801, 545))
+joint("west_sw", (-4.8, 2.4, 1.9), C=(1011, 470), F=(978, 366))
+joint("red_sw", (-4.4, -4, 1.9), D=(764, 230), E=(764, 135))
+joint("front_se", (3.1, -3.8, 1.8), A=(738, 461), C=(946, 185))
+joint("front_ne", (3.1, -3.5, 1.8), A=(793, 454), C=(922, 187))
