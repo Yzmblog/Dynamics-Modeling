@@ -351,5 +351,21 @@
  "median_miss_px": 4.74,
  "readings": 337,
  "loose_readings": 14,
- "loose_median_miss_px": 1.02
+ "loose_median_miss_px": 1.02,
+ "checks": {
+  "G": {
+   "readings": 39,
+   "median_px": 5.4,
+   "worst_px": 16.2,
+   "median_cm": 3.7,
+   "worst_cm": 11.8
+  },
+  "H": {
+   "readings": 43,
+   "median_px": 3.8,
+   "worst_px": 21.3,
+   "median_cm": 3.7,
+   "worst_cm": 26.4
+  }
+ }
 }

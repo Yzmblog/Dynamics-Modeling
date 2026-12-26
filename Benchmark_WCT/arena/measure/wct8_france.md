@@ -22,3 +22,31 @@ measured across the equipment envelope. The sloping apron outside the boundary i
 The specification also gives the 18 mm board thickness. Check the reconstruction against the footage
 before borrowing any other dimensions from the standard Quad. In particular the two central tables
 are open underneath and connected by a narrow board.
+
+## Reproduce the measurements
+
+From `Benchmark_WCT`, with your own full-resolution frames:
+
+```sh
+python arena/measure/views.py arena/measure/wct8_france_readings.py
+python arena/measure/look.py draw arena/measure/wct8_france_readings.py G G.jpg G-overlay.png
+python arena/measure/look.py draw arena/measure/wct8_france_readings.py H H.jpg H-overlay.png
+```
+
+A–F give six camera poses from four corners of the floor. The joint fit of 337 readings has
+a median residual of 4.74 pixels. Its largest residual (19.5 px) is on the green link to
+the tray, where the end disappears behind the front beam in B. The top is modelled as a
+single incline. Another 14 observations locate seven rail joints with the cameras fixed
+(median 1.02 px). The far end of the east bench in C is hidden by the wooden gantry.
+The two posts were measured separately from the overhang.
+
+| Independent frame | Points | Median miss | Largest miss |
+|---|---:|---:|---:|
+| G | 39 | 5.4 px / 3.7 cm | 16.2 px / 11.8 cm |
+| H | 43 | 3.8 px / 3.7 cm | 21.3 px / 26.4 cm |
+
+For each prediction, `views.py` holds the geometry fixed and fits the camera to the
+other points in that frame. The centimetres convert the image residual at the point's
+distance. They do not measure absolute 3D accuracy. The largest discrepancy in H is at
+the junction of the bench and the high beam, where the edges overlap. These checks
+cover visible corners, not the hidden supports or the exact shape of the tubular frames.
