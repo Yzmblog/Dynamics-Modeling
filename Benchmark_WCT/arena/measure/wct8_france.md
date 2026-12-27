@@ -35,17 +35,17 @@ python arena/measure/look.py draw arena/measure/wct8_france_readings.py H H.jpg 
 ```
 
 A–F give six camera poses from four corners of the floor. The joint fit of 337 readings has
-a median residual of 4.74 pixels. Its largest residual (19.5 px) is on the green link to
+a median residual of 4.65 pixels. Its largest residual (22.5 px) is on the green link to
 the tray, where the end disappears behind the front beam in B. The top is modelled as a
 single incline. Another 28 observations place seven rail joints and the two short green boards beside
-the sled with the cameras fixed (median 1.20 px). In B and C the two tops can be distinguished
+the sled with the cameras fixed (median 1.21 px). In B and C the two tops can be distinguished
 at 1.14 m and 0.96 m. The far end of the east bench in C is hidden by the wooden gantry.
 The two posts were measured separately from the overhang.
 
 | Independent frame | Points | Median miss | Largest miss |
 |---|---:|---:|---:|
-| G | 39 | 5.4 px / 3.7 cm | 16.2 px / 11.8 cm |
-| H | 43 | 3.8 px / 3.7 cm | 21.3 px / 26.4 cm |
+| G | 39 | 5.3 px / 3.7 cm | 16.2 px / 11.8 cm |
+| H | 43 | 3.9 px / 3.8 cm | 20.9 px / 25.8 cm |
 
 For each prediction, `views.py` holds the geometry fixed and fits the camera to the
 other points in that frame. The centimetres convert the image residual at the point's

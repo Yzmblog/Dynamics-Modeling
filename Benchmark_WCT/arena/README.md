@@ -170,7 +170,7 @@ front beam, facing the gap between the tray and the sled. On the walking map, th
 the west end of the tables. All eight evader starts lie on this connected part of the floor.
 
 The 12 m lines, 12.1 m equipment envelope and 18 mm boards follow the Quad specification. The fitted ends
-of the Sisters extend 7–11 cm beyond the west edge of the envelope, the east tower 3 cm beyond the north
+of the Sisters extend 8–11 cm beyond the west edge of the envelope, the east tower 3 cm beyond the north
 edge and the bench 52 cm beyond the east edge. The simulation trims these ends to the envelope. The bench
 posts sit just inside the line of the envelope. The error table refers to the original fit, before trimming.
 The top rails reach 1.99 m in the model, above the standard Quad's 1.85 m. Two views of each high rail

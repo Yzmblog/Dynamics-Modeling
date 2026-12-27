@@ -9,6 +9,7 @@ Pixels are on the full HD image. Only identifiable corners are included.
 SIZE, CAMERAS, READINGS, START, BOARDS, CHECKS = {}, {}, [], {}, {}, []
 FIXED = {"side": 12.1}
 PIXEL = 6.0
+LAST_STAGE = True
 
 
 def camera(view, x, y, z, yaw, pitch, focal):
