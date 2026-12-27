@@ -19,8 +19,10 @@ motion data see [`NOTICE`](../NOTICE).
 | [WCT 2 - Match 4 - Super Hunters v PK Monsters](https://www.youtube.com/watch?v=D28gAjgfK3s) (video, 2018-08-26) | frames at 15 and 85 s | `wct2017` |
 | [WCT 4 - Best Chase Competition](https://www.youtube.com/watch?v=DYREcoSsHkc) (video, 2020-01-08) | frames at 7.5, 27.5 and 157.5 s | `quad12` |
 | [(BYFC) - 1v1 Parkour Tag Finals](https://www.youtube.com/watch?v=hYAtiX-8p80) (video, 2021-09-14) | frames at 6, 18.4, 20, 49.7, 105.6, 185, 187.4, 189, 190.6, 269.8, 302.2, 305.8, 410.7, 444, 445.2, 453.8, 504.9, 540, 545, 545.5, 546.2, 549, 581.4, 620 and 654.3 s | `wct2021` |
+| [WCT8 France LIVE / Day 2 Knockouts / The 30-Chase Format Debuts, Winner Goes to Worlds](https://www.youtube.com/watch?v=j24g90Ji0M4) (video, 2026-10-25) | frames at 1708.5, 1715.9, 1745.8, 1918.0, 7011.7 and 7014.5 s to fit the boards, posts and rails | `wct8_france` |
 | [Chasers](https://www.worldchasetag.com/chasers) (page) | how often and how fast its athletes tag | the human scale |
-| [The Quad](https://www.worldchasetag.com/quad) (page) | the specification of the 12 m and the 8 m Quad | `quad12`, `quad8` |
+| [The Quad](https://www.worldchasetag.com/quad) (page) | the specification of the 12 m and the 8 m Quad, including the 12.1 m equipment span and 18 mm board thickness used for WCT8 France | `quad12`, `quad8`, `wct8_france` |
+| [WCT8 France: Sauvages End Parkour59's Reign in Historic Final](https://www.worldchasetag.com/news/wct8-france-sauvages-end-parkour59s-reign-in-historic-final) (page) | the event dates and the venue, UBC40 in Saint-Vincent de Tyrosse | `wct8_france` |
 | [World Chase Tag Sporting Regulations, WCT8 Season](https://www.worldchasetag.com/the-rulebook) (page) | the rules of a chase; where a chase starts | the game, `quad12` |
 
 ## Chase Alphen
@@ -48,6 +50,12 @@ motion data see [`NOTICE`](../NOTICE).
 | material | what was read | used for |
 |---|---|---|
 | [World Cup Rule Book](https://khokhochampions.com/wp-content/uploads/2024/11/WORLD-CUP-RULE-BOOK.pdf) (document, 2024) | the playfield and its layout drawing | `khokho` |
+
+## Quadside
+
+| material | what was read | used for |
+|---|---|---|
+| [WCT8 France LIVE / Day 1 Group Stage / The Superteam Debuts, 1 Ticket to Worlds](https://www.youtube.com/watch?v=4-k6xHMNsZ0) (video, 2026-10-25) | frames at 3181.0 and 3614.0 s held out to check the fit | `wct8_france` |
 
 ## RoboMaster Organizing Committee
 

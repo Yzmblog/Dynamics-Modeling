@@ -4,10 +4,11 @@
   "title": "The Quad",
   "whose": "World Chase Tag",
   "link": "https://www.worldchasetag.com/quad",
-  "read": "the specification of the 12 m and the 8 m Quad",
+  "read": "the specification of the 12 m and the 8 m Quad, including the 12.1 m equipment span and 18 mm board thickness used for WCT8 France",
   "used": [
    "quad12",
-   "quad8"
+   "quad8",
+   "wct8_france"
   ],
   "seen": "2026-12-26"
  },
@@ -233,5 +234,43 @@
    "kabaddi"
   ],
   "seen": "2026-12-26"
+ },
+ {
+  "what": "page",
+  "title": "WCT8 France: Sauvages End Parkour59's Reign in Historic Final",
+  "whose": "World Chase Tag",
+  "link": "https://www.worldchasetag.com/news/wct8-france-sauvages-end-parkour59s-reign-in-historic-final",
+  "read": "the event dates and the venue, UBC40 in Saint-Vincent de Tyrosse",
+  "used": [
+   "wct8_france"
+  ],
+  "seen": "2026-12-26",
+  "by": "Zhengming Yu"
+ },
+ {
+  "what": "video",
+  "title": "WCT8 France LIVE | Day 2 Knockouts | The 30-Chase Format Debuts, Winner Goes to Worlds",
+  "whose": "World Chase Tag",
+  "published": "2026-10-25",
+  "link": "https://www.youtube.com/watch?v=j24g90Ji0M4",
+  "read": "frames at 1708.5, 1715.9, 1745.8, 1918.0, 7011.7 and 7014.5 s to fit the boards, posts and rails",
+  "used": [
+   "wct8_france"
+  ],
+  "seen": "2026-12-26",
+  "by": "Zhengming Yu"
+ },
+ {
+  "what": "video",
+  "title": "WCT8 France LIVE | Day 1 Group Stage | The Superteam Debuts, 1 Ticket to Worlds",
+  "whose": "Quadside",
+  "published": "2026-10-25",
+  "link": "https://www.youtube.com/watch?v=4-k6xHMNsZ0",
+  "read": "frames at 3181.0 and 3614.0 s held out to check the fit",
+  "used": [
+   "wct8_france"
+  ],
+  "seen": "2026-12-26",
+  "by": "Zhengming Yu"
  }
 ]
