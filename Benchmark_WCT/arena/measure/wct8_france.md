@@ -53,3 +53,35 @@ distance. They do not measure absolute 3D accuracy. The largest discrepancy in H
 the junction of the bench and the high beam, where the edges overlap. These checks
 cover visible corners. The two short green boards, hidden supports and tubular frames have no
 independent error estimate.
+
+## Comparison with WCT 7
+
+The two broadcasts show the same arrangement of obstacles. Each of the 25 board tops
+measured at UBC40 has a counterpart in the [WCT 7 fit](wct2026_readings.py).
+Run `python arena/measure/compare_wct8_france.py` from `Benchmark_WCT` to see each pair
+and repeat the checks below. The comparison uses the fitted dimensions before either
+generator trims any boards. Both floors are centred at the origin with the start to
+the south. There is no further alignment or change of scale.
+
+The median horizontal distance between paired centres is **8.0 cm**. The largest is
+**25.3 cm** at the north-west platform. The median absolute difference in centre
+height is **3.4 cm**, taking the mean of the two end heights on a slope.
+The corresponding differences in board dimensions are **2.5 cm** east–west and
+**2.3 cm** north–south, using the nearest compass axis for each side. Signed changes
+in the script are UBC40 minus WCT 7.
+
+How well does the WCT 7 fit alone predict the two UBC40 frames? For each geometry
+we repeat the same camera fit leaving out one point at a time, with the same starting
+poses and pixel readings. Neither geometry uses G or H in its fit.
+
+| UBC40 frame | Points | WCT 7 median miss | UBC40 median miss |
+|---|---:|---:|---:|
+| G | 39 | 6.7 px | 5.3 px |
+| H | 43 | 4.9 px | 3.9 px |
+
+The UBC40 fit improves both predictions by about a pixel. This gives little evidence
+for a distinct layout. The WCT 7 scale is uncertain by about 3% and the UBC40 fit
+assumes a square floor and axis-aligned boards. These choices can shift the estimated
+centres. The two simulations also treat the bank and supports differently. WCT 7
+includes a solid bank and a starter plate, both excluded from the UBC40 model
+and from the board comparison.
