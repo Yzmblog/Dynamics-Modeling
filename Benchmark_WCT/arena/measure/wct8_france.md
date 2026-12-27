@@ -4,7 +4,8 @@ The [event report](https://www.worldchasetag.com/news/wct8-france-sauvages-end-p
 identifies the venue. Times below are seconds from the start of each linked recording at 1920 × 1080.
 The two group-stage frames were set aside **before** measuring the knockout footage.
 They test another day of filming, including any movement of equipment between days.
-No broadcast images are distributed here.
+The [materials list](../../docs/MATERIALS.md) records the two publishers, the seconds read,
+the event report and the Quad specification. No broadcast images are distributed here.
 
 | Frame | Recording and time | What identifies the view |
 |---|---|---|

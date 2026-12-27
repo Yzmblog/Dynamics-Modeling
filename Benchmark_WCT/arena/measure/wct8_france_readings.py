@@ -1,6 +1,8 @@
 """WCT8 France, UBC40. Fit with python arena/measure/views.py arena/measure/wct8_france_readings.py.
 
-See wct8_france.md for the source, seconds, scale and the two frames kept out of the fit.
+Fit A–F from https://www.youtube.com/watch?v=j24g90Ji0M4
+Check G and H from https://www.youtube.com/watch?v=4-k6xHMNsZ0
+See wct8_france.md for the exact seconds and scale.
 Metres from the centre, x east, y north, z up. The Starter Plate is on the south side.
 Pixels are on the full HD image. Only identifiable corners are included.
 """
